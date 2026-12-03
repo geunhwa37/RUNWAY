@@ -49,19 +49,27 @@
 
 ### 01. 출발 전 · 목표 설정과 페이스 플랜
 
-<img src="docs/assets/readme/showcase/prepare.gif" alt="목표를 조절하고 코스·몸 상태에 맞는 구간별 페이스 계획을 확인합니다." width="900" />
+거리·시간·페이스 목표를 설정하고, 코스와 몸 상태에 맞는 구간별 페이스를 확인합니다.
+
+<img src="docs/assets/readme/showcase/prepare.gif" alt="목표를 조절하고 코스·몸 상태에 맞는 구간별 페이스 계획을 확인합니다." width="480" />
 
 ### 02. 달리는 중 · 지도와 워치 코칭
 
-<img src="docs/assets/readme/showcase/coaching-live.gif" alt="폰에서 3D 지도를 확인하고 워치에서 심박 기반 페이스·음성·진동 코칭을 받습니다." width="900" />
+폰으로 경로를 확인하고 워치에서 안내 페이스를 받습니다. 심박 변화에 따라 음성·진동 코칭이 이어집니다.
+
+<img src="docs/assets/readme/showcase/coaching-live.gif" alt="폰에서 3D 지도를 확인하고 워치에서 심박 기반 페이스·음성·진동 코칭을 받습니다." width="480" />
 
 ### 03. 함께 달리기 · 공동 페이스 그룹런
 
-<img src="docs/assets/readme/showcase/together.svg" alt="참가자 기록을 반영한 공동 페이스와 멤버 준비 상태를 확인하고 함께 출발합니다." width="900" />
+참가자 기록을 반영한 공동 페이스를 제안하고, 멤버들의 준비 상태를 확인한 뒤 함께 출발합니다.
+
+<img src="docs/assets/readme/showcase/together.svg" alt="참가자 기록을 반영한 공동 페이스와 멤버 준비 상태를 확인하고 함께 출발합니다." width="240" />
 
 ### 04. 러닝 후 · 분석과 기록 공유
 
-<img src="docs/assets/readme/showcase/records-live.gif" alt="페이스·심박 변화를 분석하고 달린 경로를 재생하며 기록을 공유합니다." width="900" />
+페이스·심박 변화를 돌아보고 달린 경로를 재생합니다. 러닝 기록은 공유 카드로 남길 수 있습니다.
+
+<img src="docs/assets/readme/showcase/records-live.gif" alt="페이스·심박 변화를 분석하고 달린 경로를 재생하며 기록을 공유합니다." width="480" />
 
 ## 핵심 기술
 
