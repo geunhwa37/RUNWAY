@@ -16,7 +16,7 @@
 
 ## 목차
 
-[프로젝트 소개](#프로젝트-소개) · [팀 구성](#팀-구성) · [기술 스택](#기술-스택) · [시스템 아키텍처](#시스템-아키텍처) · [주요 기능](#주요-기능) · [핵심 기술](#핵심-기술) · [프로젝트 산출물](#프로젝트-산출물)
+[프로젝트 소개](#프로젝트-소개) · [기술 스택](#기술-스택) · [시스템 아키텍처](#시스템-아키텍처) · [주요 기능](#주요-기능) · [핵심 기술](#핵심-기술) · [프로젝트 산출물](#프로젝트-산출물)
 
 ## 프로젝트 소개
 
@@ -27,18 +27,6 @@
 | 출발 전 | 달리는 중 | 러닝 후 |
 | :---: | :---: | :---: |
 | 코스 추천 · 구간별 페이스 계획 | 심박 예측 · 음성·진동 코칭 · 그룹런 | 경로·페이스·심박 분석 · 기록 공유 |
-
-## 팀 구성
-
-| 이름 | 포지션 |
-| --- | --- |
-| 김강민 | 팀장 · Backend |
-| 이근화 | Infra |
-| 박은서 | Frontend · AI |
-| 안성윤 | AI |
-| 구도연 | AI |
-| 김서현 | Backend |
-| 강현 | Backend |
 
 ## 기술 스택
 
@@ -61,32 +49,59 @@
 
 ### 01. 코스 추천 · 구간별 페이스 플랜
 
-<img src="docs/assets/readme/showcase/course.svg" alt="코스 조건·추천 코스·구간별 페이스 플랜 원본 화면" width="900" />
+<table width="900">
+  <tr>
+    <th align="center" width="300">코스 조건 설정</th>
+    <th align="center" width="300">맞춤 코스 추천</th>
+    <th align="center" width="300">구간별 페이스 플랜</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle"><img src="docs/assets/readme/course-conditions.png" alt="코스 조건 설정" width="229" height="360" /></td>
+    <td align="center" valign="middle"><img src="docs/assets/readme/recommended-course.png" alt="맞춤 코스 추천" width="192" height="360" /></td>
+    <td align="center" valign="middle"><img src="docs/assets/readme/pace-plan.png" alt="구간별 페이스 플랜" width="162" height="360" /></td>
+  </tr>
+</table>
 
 ### 02. 운동 준비도 · 개인 러닝
 
-<img src="docs/assets/readme/showcase/readiness.svg" alt="목표 설정과 운동 준비도 원본 화면" width="900" />
+<table width="900">
+  <tr>
+    <th align="center" width="300">목표 선택</th>
+    <th align="center" width="300">목표 조절</th>
+    <th align="center" width="300">운동 준비도</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle"><img src="docs/assets/readme/goal-overview.png" alt="목표 선택" width="162" height="360" /></td>
+    <td align="center" valign="middle"><img src="docs/assets/readme/goal-setting.gif" alt="목표 조절" width="162" height="360" /></td>
+    <td align="center" valign="middle"><img src="docs/assets/readme/readiness.png" alt="운동 준비도" width="162" height="360" /></td>
+  </tr>
+</table>
 
 ### 03. 개인 러닝 · 워치 코칭
 
-<img src="docs/assets/readme/showcase/coaching.svg" alt="실제 앱의 러닝 시작 화면과 워치 코칭 화면" width="900" />
+<table width="900">
+  <tr>
+    <th align="center" width="300">러닝 시작</th>
+    <th align="center" width="300">워치 페이스 코칭</th>
+    <th align="center" width="300">실시간 러닝 지도</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle"><img src="docs/assets/readme/run-start-map.png" alt="러닝 시작" width="162" height="360" /></td>
+    <td align="center" valign="middle"><img src="docs/assets/readme/watch-coaching.png" alt="워치 페이스 코칭" width="200" height="200" /></td>
+    <td align="center" valign="middle"><img src="docs/assets/readme/map-3d.gif" alt="실시간 러닝 지도" width="161" height="360" /></td>
+  </tr>
+</table>
 
-### 04. 공동 페이스로 함께 달리는 그룹런
-
-<img src="docs/assets/readme/showcase/group.svg" alt="공동 페이스·지도·참가자가 보이는 그룹런 원본 화면" width="900" />
-
-### 05. 러닝 분석 · 기록 공유
-
-<img src="docs/assets/readme/showcase/analysis.svg" alt="실제 앱에서 촬영한 러닝 분석 화면" width="900" />
-
-<details>
-<summary><strong>실제 동작 더 보기</strong></summary>
-
-| 목표 조절 | 러닝 지도 |
-| :---: | :---: |
-| <img src="docs/assets/readme/goal-setting.gif" alt="목표 조절 동작" width="210" /> | <img src="docs/assets/readme/map-3d.gif" alt="러닝 지도 동작" width="210" /> |
-
-</details>
+<table width="900">
+  <tr>
+    <th align="center" width="450">04. 공동 페이스 그룹런</th>
+    <th align="center" width="450">05. 러닝 분석 · 기록 공유</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle"><img src="docs/assets/readme/group-run.png" alt="04. 공동 페이스 그룹런" width="161" height="360" /></td>
+    <td align="center" valign="middle"><img src="docs/assets/readme/run-analysis.png" alt="05. 러닝 분석 · 기록 공유" width="162" height="360" /></td>
+  </tr>
+</table>
 
 ## 핵심 기술
 
