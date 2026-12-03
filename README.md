@@ -47,61 +47,21 @@
 
 ## 주요 기능
 
-### 01. 코스 추천 · 구간별 페이스 플랜
+### 01. 출발 전 · 목표 설정과 페이스 플랜
 
-<table width="900">
-  <tr>
-    <th align="center" width="300">코스 조건 설정</th>
-    <th align="center" width="300">맞춤 코스 추천</th>
-    <th align="center" width="300">구간별 페이스 플랜</th>
-  </tr>
-  <tr>
-    <td align="center" valign="middle"><img src="docs/assets/readme/course-conditions.png" alt="코스 조건 설정" width="229" height="360" /></td>
-    <td align="center" valign="middle"><img src="docs/assets/readme/recommended-course.png" alt="맞춤 코스 추천" width="192" height="360" /></td>
-    <td align="center" valign="middle"><img src="docs/assets/readme/pace-plan.png" alt="구간별 페이스 플랜" width="162" height="360" /></td>
-  </tr>
-</table>
+<img src="docs/assets/readme/showcase/prepare.gif" alt="목표를 조절하고 코스·몸 상태에 맞는 구간별 페이스 계획을 확인합니다." width="900" />
 
-### 02. 운동 준비도 · 개인 러닝
+### 02. 달리는 중 · 지도와 워치 코칭
 
-<table width="900">
-  <tr>
-    <th align="center" width="300">목표 선택</th>
-    <th align="center" width="300">목표 조절</th>
-    <th align="center" width="300">운동 준비도</th>
-  </tr>
-  <tr>
-    <td align="center" valign="middle"><img src="docs/assets/readme/goal-overview.png" alt="목표 선택" width="162" height="360" /></td>
-    <td align="center" valign="middle"><img src="docs/assets/readme/goal-setting.gif" alt="목표 조절" width="162" height="360" /></td>
-    <td align="center" valign="middle"><img src="docs/assets/readme/readiness.png" alt="운동 준비도" width="162" height="360" /></td>
-  </tr>
-</table>
+<img src="docs/assets/readme/showcase/coaching-live.gif" alt="폰에서 3D 지도를 확인하고 워치에서 심박 기반 페이스·음성·진동 코칭을 받습니다." width="900" />
 
-### 03. 개인 러닝 · 워치 코칭
+### 03. 함께 달리기 · 공동 페이스 그룹런
 
-<table width="900">
-  <tr>
-    <th align="center" width="300">러닝 시작</th>
-    <th align="center" width="300">워치 페이스 코칭</th>
-    <th align="center" width="300">실시간 러닝 지도</th>
-  </tr>
-  <tr>
-    <td align="center" valign="middle"><img src="docs/assets/readme/run-start-map.png" alt="러닝 시작" width="162" height="360" /></td>
-    <td align="center" valign="middle"><img src="docs/assets/readme/watch-coaching.png" alt="워치 페이스 코칭" width="200" height="200" /></td>
-    <td align="center" valign="middle"><img src="docs/assets/readme/map-3d.gif" alt="실시간 러닝 지도" width="161" height="360" /></td>
-  </tr>
-</table>
+<img src="docs/assets/readme/showcase/together.svg" alt="참가자 기록을 반영한 공동 페이스와 멤버 준비 상태를 확인하고 함께 출발합니다." width="900" />
 
-<table width="900">
-  <tr>
-    <th align="center" width="450">04. 공동 페이스 그룹런</th>
-    <th align="center" width="450">05. 러닝 분석 · 기록 공유</th>
-  </tr>
-  <tr>
-    <td align="center" valign="middle"><img src="docs/assets/readme/group-run.png" alt="04. 공동 페이스 그룹런" width="161" height="360" /></td>
-    <td align="center" valign="middle"><img src="docs/assets/readme/run-analysis.png" alt="05. 러닝 분석 · 기록 공유" width="162" height="360" /></td>
-  </tr>
-</table>
+### 04. 러닝 후 · 분석과 기록 공유
+
+<img src="docs/assets/readme/showcase/records-live.gif" alt="페이스·심박 변화를 분석하고 달린 경로를 재생하며 기록을 공유합니다." width="900" />
 
 ## 핵심 기술
 

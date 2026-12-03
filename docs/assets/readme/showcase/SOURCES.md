@@ -29,4 +29,11 @@
 - `docs/design/watch-handoff/screens/`는 해당 README에 숫자가 목업이고 계약 대조가 안 된 디자인 핸드오프라고 명시돼 있어, 실제 실행 캡처로 추가하지 않습니다.
 - 신규 실제 기기 캡처를 생성한 것은 아닙니다. 워치의 최신 구현은 `wear/app/src/main/java/com/runway/watch/ui/`를 기준으로 확인합니다.
 
-- 주요 기능 화면은 동일한 표·캡션·모바일 높이 360px로 통일했습니다. 워치는 원본 비율을 유지해 200px로 표시하며 GIF는 직접 참조합니다.
+## 기능별 폰 목업 구성
+
+- 주요 기능은 출발 전·달리는 중·그룹런·러닝 후 네 묶음으로 선별했습니다. PPT의 민트 포인트와 기능 소개 흐름을 참고했습니다.
+- `prepare.gif`: GitLab 원본 `goal-setting.gif` + 발표자료 `pace-plan.png`.
+- `coaching-live.gif`: GitLab 원본 `map-3d.gif` + 발표자료 `watch-coaching.png`. 워치의 원래 베젤을 그대로 사용합니다.
+- `together.svg`: GitLab에 보관된 발표자료 원본 `group-run.png`.
+- `records-live.gif`: 실제 앱 캡처 `run-analysis.png` + 최종 발표자료 29쪽의 `ppt/media/image53.gif`(경로 재생·기록 공유).
+- 화면 내용은 새로 그리지 않고 원본을 비율 유지해 폰 프레임 안에 배치했습니다. 애니메이션은 원본에서 8초 분량을 반복 재생합니다.
